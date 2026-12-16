@@ -89,7 +89,7 @@ require __DIR__ . '/header.php';
             <p class="project-note">A student-made catalog concept. Not affiliated with Apple Inc.</p>
         </div>
         <div class="hero-photo">
-            <img src="assets/apple logo.webp" alt="Apple logo">
+            <img src="assets/macbook.webp" alt="A collection of MacBook laptops">
         </div>
     </section>
 
