@@ -10,7 +10,7 @@ $products = [
         'category' => 'iPhone',
         'price' => 69990.00,
         'stock' => 8,
-        'image' => 'assets/iphone.webp',
+        'image' => 'assets/iphone.jpg',
         'imageAlt' => 'iPhone photographed beside a laptop',
         'description' => 'A powerful camera and a brilliant display, made for your everyday.',
     ],
