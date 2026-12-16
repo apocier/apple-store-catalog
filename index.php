@@ -11,12 +11,12 @@ $products = [
         'price' => 69990.00,
         'stock' => 8,
         'image' => 'assets/iphone.webp',
-        'imageAlt' => 'iPhone photographed beside a laptop',
+        'imageAlt' => 'iPhone 18 Pro Burgundy',
         'description' => 'A powerful camera and a brilliant display, made for your everyday.',
     ],
     [
         'id' => 'mac',
-        'name' => 'MacBook Air 13”',
+        'name' => 'MacBook Neo”',
         'category' => 'Mac',
         'price' => 69990.00,
         'stock' => 2,
@@ -89,7 +89,7 @@ require __DIR__ . '/header.php';
             <p class="project-note">A student-made catalog concept. Not affiliated with Apple Inc.</p>
         </div>
         <div class="hero-photo">
-            <img src="assets/macbook.webp" alt="Close-up photograph of a MacBook laptop">
+            <img src="assets/apple logo.webp" alt="Apple logo">
         </div>
     </section>
 
