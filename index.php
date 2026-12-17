@@ -6,7 +6,7 @@ $pageTitle = 'Apple Store | Explore the latest lineup';
 $products = [
     [
         'id' => 'iphone',
-        'name' => 'iPhone 16 Pro',
+        'name' => 'iPhone 18 Pro Burgundy',
         'category' => 'iPhone',
         'price' => 69990.00,
         'stock' => 8,
@@ -16,7 +16,7 @@ $products = [
     ],
     [
         'id' => 'mac',
-        'name' => 'MacBook Neo”',
+        'name' => 'MacBook Neo',
         'category' => 'Mac',
         'price' => 69990.00,
         'stock' => 2,
@@ -36,9 +36,9 @@ $products = [
     ],
     [
         'id' => 'airpods',
-        'name' => 'AirPods Pro 2',
+        'name' => 'AirPods 4 ANC',
         'category' => 'AirPods',
-        'price' => 14990.00,
+        'price' => 9,990.00,
         'stock' => 15,
         'image' => 'assets/airpods.webp',
         'imageAlt' => 'Wireless earbuds and their charging case',
@@ -56,12 +56,12 @@ $products = [
     ],
     [
         'id' => 'iphone-16',
-        'name' => 'iPhone 16',
+        'name' => 'iPhone 17',
         'category' => 'iPhone',
         'price' => 49990.00,
         'stock' => 10,
-        'image' => 'assets/accessory.webp',
-        'imageAlt' => 'Close-up of the back of an iPhone',
+        'image' => 'assets/iphone1.webp',
+        'imageAlt' => 'Close-up of of an iPhone',
         'description' => 'All the essentials, with a camera ready for the moment.',
     ],
 ];
