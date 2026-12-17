@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Explore a student-made catalog of Apple products.">
     <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
+    <link rel="icon" type="image/webp" href="assets/apple%20logo.webp">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
