@@ -26,12 +26,12 @@ $products = [
     ],
     [
         'id' => 'ipad',
-        'name' => 'iPad Air 11”',
+        'name' => 'iPad Pro (M5)',
         'category' => 'iPad',
-        'price' => 39990.00,
+        'price' => 109,990.00,
         'stock' => 0,
         'image' => 'assets/ipad.webp',
-        'imageAlt' => 'iPad with a bright screen and Apple Pencil',
+        'imageAlt' => 'The Powerful iPad Pro with M5 chip',
         'description' => 'A versatile canvas for notes, ideas, and entertainment.',
     ],
     [
@@ -46,9 +46,9 @@ $products = [
     ],
     [
         'id' => 'watch',
-        'name' => 'Apple Watch Series 10',
+        'name' => 'Apple Watch Series 12',
         'category' => 'Watch',
-        'price' => 24990.00,
+        'price' => 28990.00,
         'stock' => 5,
         'image' => 'assets/watch.webp',
         'imageAlt' => 'Minimal photo of a smartwatch with a light band',
