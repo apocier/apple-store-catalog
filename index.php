@@ -86,7 +86,7 @@ require __DIR__ . '/header.php';
             <h1 id="hero-title">The best of Apple.<br><span>All in one place.</span></h1>
             <p class="hero-description">Discover the devices you love, thoughtfully brought together in a simple product showcase.</p>
             <a class="button button-dark" href="#catalog">Explore the lineup <span aria-hidden="true">↓</span></a>
-            <p class="project-note">A student-made catalog concept. Not affiliated with Apple Inc.</p>
+            <p class="project-note">For every Apple need, a solution is available.</p>
         </div>
         <div class="hero-photo">
             <img src="assets/apple logo.webp" alt="Apple logo">
